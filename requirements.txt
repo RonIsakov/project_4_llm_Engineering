@@ -1,0 +1,14 @@
+# HW4 — Agentic RAG support agent — runtime dependencies (pinned to the assignment spec).
+# `pip install -r requirements.txt` in a fresh venv, then `from hw4 import answer_question`.
+openai==1.51.0
+httpx==0.27.2            # openai 1.51.0 breaks on httpx>=0.28 (removed `proxies` kwarg)
+chromadb==0.5.5
+sentence-transformers==3.0.1
+mongomock==4.1.2
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1     # loads credentials from a local .env (see .env.example)
+# Listed in the assignment spec; used only to build the dev catalog (the agent
+# reads product_data.csv with the stdlib csv module and imports neither).
+kagglehub==0.3.3
+pandas==2.2.2
